@@ -1,36 +1,6 @@
 {
-  "updated_at": "2026-11-21T13:06:29+00:00",
+  "updated_at": "2026-11-22T13:06:42+00:00",
   "events": {
-    "ibeach-leagues:league:105619": {
-      "fingerprint": "707585a76526a263",
-      "name": "Fall 2026 Sunday Coed 2v2 Level B",
-      "start_date": "2026-08-23",
-      "last_seen": "2026-08-19T15:55:02+00:00"
-    },
-    "ibeach-leagues:league:105617": {
-      "fingerprint": "a065322b4791e53b",
-      "name": "Fall 2026 Sunday Coed 4v4 Level B/BB(beginner intermediate)",
-      "start_date": "2026-08-23",
-      "last_seen": "2026-08-19T15:55:02+00:00"
-    },
-    "ibeach-leagues:league:105616": {
-      "fingerprint": "654e1d6f48c16dc1",
-      "name": "Fall 2026 Sunday Coed 6v6 Levels Recreational/B",
-      "start_date": "2026-08-23",
-      "last_seen": "2026-08-23T13:15:09+00:00"
-    },
-    "ibeach-leagues:league:105618": {
-      "fingerprint": "fbc28bc8b5c0ed2b",
-      "name": "Fall 2026 Sunday Women's 4v4 Level B/BB (beginner intermediate/upper intermediate)",
-      "start_date": "2026-08-23",
-      "last_seen": "2026-08-19T15:55:02+00:00"
-    },
-    "ibeach-leagues:league:105699": {
-      "fingerprint": "0c708d18ad5fc12a",
-      "name": "NEW Fall 2026 Sunday Men's 2v2 Level B/BB",
-      "start_date": "2026-08-23",
-      "last_seen": "2026-08-19T15:55:02+00:00"
-    },
     "ibeach-leagues:league:105623": {
       "fingerprint": "bc49c98c1a746400",
       "name": "Fall 2026 Monday \"Cali\" Coed 2v2 Level BB/A (competitive/upper intermediate)",
@@ -102,12 +72,6 @@
       "name": "Late Fall 2026 Sunday Downtown Indoor Volleyball 6's League - Fountain Square",
       "start_date": "2026-10-11",
       "last_seen": "2026-08-19T15:55:02+00:00"
-    },
-    "ibeach-tournaments:tournament:40176": {
-      "fingerprint": "6cf214a87474e918",
-      "name": "Bluefire BYOP Quads Lottery",
-      "start_date": "2026-08-23",
-      "last_seen": "2026-08-19T16:06:18+00:00"
     },
     "ibeach-leagues:league:103204": {
       "fingerprint": "cd2c228e3c13445b",
@@ -512,10 +476,10 @@
       "last_seen": "2026-09-23T13:11:26+00:00"
     },
     "ibeach-tournaments:tournament:41101": {
-      "fingerprint": "86a9e4659d778464",
+      "fingerprint": "fcbacbde46ad0a33",
       "name": "iBeach JUNIORS AVPA 18-12u",
       "start_date": "2026-11-22",
-      "last_seen": "2026-11-12T13:07:32+00:00"
+      "last_seen": "2026-11-22T13:06:42+00:00"
     },
     "ibeach-leagues:league:106811": {
       "fingerprint": "72e25917c8e6fa35",
@@ -818,10 +782,10 @@
       "last_seen": "2026-11-13T13:07:48+00:00"
     },
     "cca:league:110068": {
-      "fingerprint": "42a6ecfdf704c911",
+      "fingerprint": "9caea1f3a9590afe",
       "name": "Winter 2027 Thursday Downtown Indoor Volleyball 6's League - Fountain Square",
       "start_date": "2027-01-07",
-      "last_seen": "2026-11-13T13:07:48+00:00"
+      "last_seen": "2026-11-22T13:06:42+00:00"
     },
     "cca:league:110075": {
       "fingerprint": "990feeccd3eb558c",
