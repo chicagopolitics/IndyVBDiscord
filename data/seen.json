@@ -1,48 +1,6 @@
 {
-  "updated_at": "2026-11-22T13:06:42+00:00",
+  "updated_at": "2026-11-27T13:07:39+00:00",
   "events": {
-    "ibeach-leagues:league:105623": {
-      "fingerprint": "bc49c98c1a746400",
-      "name": "Fall 2026 Monday \"Cali\" Coed 2v2 Level BB/A (competitive/upper intermediate)",
-      "start_date": "2026-08-24",
-      "last_seen": "2026-08-19T15:55:02+00:00"
-    },
-    "ibeach-leagues:league:105621": {
-      "fingerprint": "2263214778c1772b",
-      "name": "Fall 2026 Monday Coed 4v4 Level B",
-      "start_date": "2026-08-24",
-      "last_seen": "2026-08-24T13:22:20+00:00"
-    },
-    "ibeach-leagues:league:105622": {
-      "fingerprint": "95407c8d0e966a5b",
-      "name": "Fall 2026 Monday Coed 4v4 Level BB/A",
-      "start_date": "2026-08-24",
-      "last_seen": "2026-08-24T13:22:20+00:00"
-    },
-    "ibeach-leagues:league:105620": {
-      "fingerprint": "a7e00b9e42efcf4b",
-      "name": "Fall 2026 Monday Coed 6v6 Level B/BB",
-      "start_date": "2026-08-24",
-      "last_seen": "2026-08-24T13:22:20+00:00"
-    },
-    "cca:league:101595": {
-      "fingerprint": "c65d23ebd242af3c",
-      "name": "Fall 2026 Wednesday Downtown Indoor Volleyball 6's League - Fountain Square",
-      "start_date": "2026-08-26",
-      "last_seen": "2026-08-19T15:55:02+00:00"
-    },
-    "ibeach-leagues:league:105610": {
-      "fingerprint": "5eaa05fe4c9ab755",
-      "name": "Fall 2026 Wednesday Coed 4v4 Level B/BB",
-      "start_date": "2026-08-26",
-      "last_seen": "2026-08-19T15:55:02+00:00"
-    },
-    "ibeach-leagues:league:105609": {
-      "fingerprint": "2def0775f2ea806a",
-      "name": "Fall 2026 Wednesday Reverse Coed 4v4 Level A/BB",
-      "start_date": "2026-08-26",
-      "last_seen": "2026-08-19T15:55:02+00:00"
-    },
     "ibeach-leagues:league:106308": {
       "fingerprint": "c520f055ee16360c",
       "name": "Fall 2026 Wednesday Men's Work Up Competitive",
@@ -72,12 +30,6 @@
       "name": "Late Fall 2026 Sunday Downtown Indoor Volleyball 6's League - Fountain Square",
       "start_date": "2026-10-11",
       "last_seen": "2026-08-19T15:55:02+00:00"
-    },
-    "ibeach-leagues:league:103204": {
-      "fingerprint": "cd2c228e3c13445b",
-      "name": "Friday Adult Open Play",
-      "start_date": "2026-08-28",
-      "last_seen": "2026-08-21T13:20:49+00:00"
     },
     "ibeach-tournaments:tournament:37012": {
       "fingerprint": "90e959a9c0545950",
@@ -668,10 +620,10 @@
       "last_seen": "2026-11-20T13:07:37+00:00"
     },
     "ibeach-leagues:league:109181": {
-      "fingerprint": "f5680bd21074039e",
+      "fingerprint": "1362e4ed7619423c",
       "name": "Friday Adult Open Play",
       "start_date": "2026-12-04",
-      "last_seen": "2026-11-04T13:07:42+00:00"
+      "last_seen": "2026-11-27T13:07:39+00:00"
     },
     "ibeach-leagues:league:109182": {
       "fingerprint": "50b72fcecefc06ac",
@@ -840,6 +792,12 @@
       "name": "Indoor Winter 2026 Wednesday Women's Work Up Competitive",
       "start_date": "2026-12-16",
       "last_seen": "2026-11-21T13:06:29+00:00"
+    },
+    "ibeach-leagues:league:109184": {
+      "fingerprint": "dd359048a53b3d83",
+      "name": "Friday Adult Open Play",
+      "start_date": "2027-01-01",
+      "last_seen": "2026-11-27T13:07:39+00:00"
     }
   }
 }
