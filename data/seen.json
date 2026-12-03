@@ -1,17 +1,11 @@
 {
-  "updated_at": "2026-11-30T13:08:47+00:00",
+  "updated_at": "2026-12-03T13:10:20+00:00",
   "events": {
     "ibeach-leagues:league:106308": {
       "fingerprint": "c520f055ee16360c",
       "name": "Fall 2026 Wednesday Men's Work Up Competitive",
       "start_date": "2026-09-09",
       "last_seen": "2026-08-20T16:21:08+00:00"
-    },
-    "ibeach-leagues:league:106298": {
-      "fingerprint": "59bb99f193489644",
-      "name": "Fall 2026 Wednesday Women's Work Up Competitive",
-      "start_date": "2026-09-02",
-      "last_seen": "2026-08-29T13:08:44+00:00"
     },
     "cca:league:102725": {
       "fingerprint": "ef8ea84fd911363e",
@@ -114,12 +108,6 @@
       "name": "OCTOBER 2026 COED 6'S INDOOR VOLLEYBALL TOURNAMENT",
       "start_date": "2026-10-23",
       "last_seen": "2026-08-24T13:22:20+00:00"
-    },
-    "ibeach-leagues:league:106748": {
-      "fingerprint": "194c22269e37f166",
-      "name": "2026 Sept Beach Training - Middle & High School advanced & intermediate",
-      "start_date": "2026-09-01",
-      "last_seen": "2026-08-25T13:21:01+00:00"
     },
     "ibeach-leagues:league:106751": {
       "fingerprint": "e03dfa7b35fd9510",
@@ -692,10 +680,10 @@
       "last_seen": "2026-11-13T13:07:48+00:00"
     },
     "cca:league:110084": {
-      "fingerprint": "25ad107db714625e",
+      "fingerprint": "8b8f82126867e6f8",
       "name": "Winter 2027 Tuesday Indoor Volleyball 6's League - Jordan YMCA",
       "start_date": "2027-01-05",
-      "last_seen": "2026-11-13T13:07:48+00:00"
+      "last_seen": "2026-12-03T13:10:20+00:00"
     },
     "cca:league:110085": {
       "fingerprint": "421a13bb9d425d3d",
