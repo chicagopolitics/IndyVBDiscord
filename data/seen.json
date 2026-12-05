@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T13:08:07+00:00",
+  "updated_at": "2026-12-05T13:06:47+00:00",
   "events": {
     "ibeach-leagues:league:106308": {
       "fingerprint": "c520f055ee16360c",
@@ -644,10 +644,10 @@
       "last_seen": "2026-11-13T13:07:48+00:00"
     },
     "cca:league:110069": {
-      "fingerprint": "b7d9c293eb2fb2fe",
+      "fingerprint": "72dae1d5635d83aa",
       "name": "Winter 2027 Monday Downtown Indoor Volleyball 6's League - Fountain Square",
       "start_date": "2027-01-04",
-      "last_seen": "2026-11-13T13:07:48+00:00"
+      "last_seen": "2026-12-05T13:06:47+00:00"
     },
     "cca:league:110082": {
       "fingerprint": "8c265a1b36f0fd0f",
@@ -698,10 +698,10 @@
       "last_seen": "2026-11-13T13:07:48+00:00"
     },
     "cca:league:110072": {
-      "fingerprint": "efd0267849ff0567",
+      "fingerprint": "33e48a42e60b928c",
       "name": "Winter 2027 Wednesday Indoor Volleyball 6's League - FBA",
       "start_date": "2027-01-06",
-      "last_seen": "2026-11-13T13:07:48+00:00"
+      "last_seen": "2026-12-05T13:06:47+00:00"
     },
     "cca:league:110074": {
       "fingerprint": "de5afe1a35031eca",
@@ -716,10 +716,10 @@
       "last_seen": "2026-11-22T13:06:42+00:00"
     },
     "cca:league:110075": {
-      "fingerprint": "990feeccd3eb558c",
+      "fingerprint": "da1d164d3417b68b",
       "name": "Winter 2027 Thursday Indoor Volleyball 6's League - FBA",
       "start_date": "2027-01-07",
-      "last_seen": "2026-11-13T13:07:48+00:00"
+      "last_seen": "2026-12-05T13:06:47+00:00"
     },
     "cca:league:110076": {
       "fingerprint": "2ff86f565204f1f2",
