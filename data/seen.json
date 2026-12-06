@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T13:06:47+00:00",
+  "updated_at": "2026-12-06T13:06:45+00:00",
   "events": {
     "ibeach-leagues:league:106308": {
       "fingerprint": "c520f055ee16360c",
@@ -24,12 +24,6 @@
       "name": "Late Fall 2026 Sunday Downtown Indoor Volleyball 6's League - Fountain Square",
       "start_date": "2026-10-11",
       "last_seen": "2026-08-19T15:55:02+00:00"
-    },
-    "ibeach-tournaments:tournament:40177": {
-      "fingerprint": "41317d1587081092",
-      "name": "Bluefire Beach Campfire Party",
-      "start_date": "2026-09-06",
-      "last_seen": "2026-08-19T16:06:18+00:00"
     },
     "ibeach-tournaments:tournament:40178": {
       "fingerprint": "06431d282d62c3ab",
@@ -686,10 +680,10 @@
       "last_seen": "2026-11-30T13:08:47+00:00"
     },
     "cca:league:110071": {
-      "fingerprint": "c51a1485a76b3983",
+      "fingerprint": "5c475a1fca63d981",
       "name": "Winter 2027 Wednesday Downtown Indoor Volleyball 6's League - Fountain Square",
       "start_date": "2027-01-06",
-      "last_seen": "2026-11-13T13:07:48+00:00"
+      "last_seen": "2026-12-06T13:06:45+00:00"
     },
     "cca:league:110073": {
       "fingerprint": "e8f1d05b0d1e8da0",
