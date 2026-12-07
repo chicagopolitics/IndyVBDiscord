@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T13:06:45+00:00",
+  "updated_at": "2026-12-07T13:08:39+00:00",
   "events": {
     "ibeach-leagues:league:106308": {
       "fingerprint": "c520f055ee16360c",
@@ -494,10 +494,10 @@
       "last_seen": "2026-11-11T13:08:09+00:00"
     },
     "ibeach-leagues:league:109125": {
-      "fingerprint": "ec39d217a8b8f4f9",
+      "fingerprint": "989eb631f4b4efb5",
       "name": "Indoor Winter 2026 Tuesday \"Cali\" Coed 2v2 Levels B/BB Intermediate",
       "start_date": "2026-12-08",
-      "last_seen": "2026-11-11T13:08:09+00:00"
+      "last_seen": "2026-12-07T13:08:39+00:00"
     },
     "ibeach-leagues:league:109116": {
       "fingerprint": "550a737a0bfb5919",
@@ -632,10 +632,10 @@
       "last_seen": "2026-11-13T13:07:48+00:00"
     },
     "ibeach-tournaments:tournament:42777": {
-      "fingerprint": "4116826e52b10029",
+      "fingerprint": "3dbd667cc3b0313d",
       "name": "Coed Reverse 4v4 Aces for Ava - Monday, Dec 21, 7p",
       "start_date": "2026-12-21",
-      "last_seen": "2026-11-13T13:07:48+00:00"
+      "last_seen": "2026-12-07T13:08:39+00:00"
     },
     "cca:league:110069": {
       "fingerprint": "72dae1d5635d83aa",
@@ -774,6 +774,24 @@
       "name": "Friday Adult Open Play",
       "start_date": "2027-01-08",
       "last_seen": "2026-12-04T13:08:07+00:00"
+    },
+    "ibeach-leagues:league:110753": {
+      "fingerprint": "f1da6e2b6a8e7ec2",
+      "name": "2027 January Beach Training - Middle & High School advanced & intermediate",
+      "start_date": "2027-01-04",
+      "last_seen": "2026-12-07T13:08:39+00:00"
+    },
+    "cca-tournaments:tournament:109959": {
+      "fingerprint": "ba97fe06a92ae373",
+      "name": "JANUARY 2027 COED 6'S INDOOR VOLLEYBALL TOURNAMENT",
+      "start_date": "2027-01-08",
+      "last_seen": "2026-12-07T13:08:39+00:00"
+    },
+    "ibeach-leagues:league:109944": {
+      "fingerprint": "b81a5f5cb22d0cb8",
+      "name": "2027 Winter 4v4 train & play coed/boys/girls 3-5th & 6-8th",
+      "start_date": "2027-01-11",
+      "last_seen": "2026-12-07T13:08:39+00:00"
     }
   }
 }
