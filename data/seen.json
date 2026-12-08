@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T13:08:39+00:00",
+  "updated_at": "2026-12-08T13:07:40+00:00",
   "events": {
     "ibeach-leagues:league:106308": {
       "fingerprint": "c520f055ee16360c",
@@ -792,6 +792,12 @@
       "name": "2027 Winter 4v4 train & play coed/boys/girls 3-5th & 6-8th",
       "start_date": "2027-01-11",
       "last_seen": "2026-12-07T13:08:39+00:00"
+    },
+    "ibeach-tournaments:tournament:43166": {
+      "fingerprint": "a2c4e5f826a2e6a3",
+      "name": "Coed Reverse 4v4 - Dec 30, 6:30pm",
+      "start_date": "2026-12-30",
+      "last_seen": "2026-12-08T13:07:40+00:00"
     }
   }
 }
