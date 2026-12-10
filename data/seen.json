@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-12-08T13:07:40+00:00",
+  "updated_at": "2026-12-10T13:09:30+00:00",
   "events": {
-    "ibeach-leagues:league:106308": {
-      "fingerprint": "c520f055ee16360c",
-      "name": "Fall 2026 Wednesday Men's Work Up Competitive",
-      "start_date": "2026-09-09",
-      "last_seen": "2026-08-20T16:21:08+00:00"
-    },
-    "cca:league:102725": {
-      "fingerprint": "ef8ea84fd911363e",
-      "name": "Fall 2026 Thursday Downtown Indoor Volleyball 6's League - Fountain Square",
-      "start_date": "2026-09-10",
-      "last_seen": "2026-08-19T15:55:02+00:00"
-    },
     "cca:league:106341": {
       "fingerprint": "5368e7b51656bb73",
       "name": "Late Fall 2026 Monday Downtown Indoor Volleyball 6's League - Fountain Square",
@@ -674,10 +662,10 @@
       "last_seen": "2026-12-03T13:10:20+00:00"
     },
     "cca:league:110085": {
-      "fingerprint": "421a13bb9d425d3d",
+      "fingerprint": "1ee9fc52d57f8d34",
       "name": "Winter 2027 Tuesday Indoor Volleyball 6's League - Pro Net Sports - Fishers",
       "start_date": "2027-01-05",
-      "last_seen": "2026-11-30T13:08:47+00:00"
+      "last_seen": "2026-12-10T13:09:30+00:00"
     },
     "cca:league:110071": {
       "fingerprint": "5c475a1fca63d981",
