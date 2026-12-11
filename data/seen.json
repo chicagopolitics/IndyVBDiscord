@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T13:09:30+00:00",
+  "updated_at": "2026-12-11T13:08:49+00:00",
   "events": {
     "cca:league:106341": {
       "fingerprint": "5368e7b51656bb73",
@@ -102,12 +102,6 @@
       "name": "Boo Bash Coed 4 Dress in Costume - now Oct 31",
       "start_date": "2026-10-31",
       "last_seen": "2026-10-22T13:12:19+00:00"
-    },
-    "ibeach-leagues:league:106804": {
-      "fingerprint": "b9fc7eb552bb7769",
-      "name": "Friday Adult Open Play",
-      "start_date": "2026-09-11",
-      "last_seen": "2026-09-04T16:44:17+00:00"
     },
     "ibeach-tournaments:tournament:41098": {
       "fingerprint": "658df67f8fd1c06c",
@@ -614,10 +608,10 @@
       "last_seen": "2026-11-12T13:07:32+00:00"
     },
     "ibeach-leagues:league:109183": {
-      "fingerprint": "0625ec1d1c73fead",
+      "fingerprint": "d7d49a61816285a4",
       "name": "Friday Adult Open Play",
       "start_date": "2026-12-18",
-      "last_seen": "2026-11-13T13:07:48+00:00"
+      "last_seen": "2026-12-11T13:08:49+00:00"
     },
     "ibeach-tournaments:tournament:42777": {
       "fingerprint": "3dbd667cc3b0313d",
@@ -662,10 +656,10 @@
       "last_seen": "2026-12-03T13:10:20+00:00"
     },
     "cca:league:110085": {
-      "fingerprint": "1ee9fc52d57f8d34",
+      "fingerprint": "421a13bb9d425d3d",
       "name": "Winter 2027 Tuesday Indoor Volleyball 6's League - Pro Net Sports - Fishers",
       "start_date": "2027-01-05",
-      "last_seen": "2026-12-10T13:09:30+00:00"
+      "last_seen": "2026-12-11T13:08:49+00:00"
     },
     "cca:league:110071": {
       "fingerprint": "5c475a1fca63d981",
@@ -786,6 +780,24 @@
       "name": "Coed Reverse 4v4 - Dec 30, 6:30pm",
       "start_date": "2026-12-30",
       "last_seen": "2026-12-08T13:07:40+00:00"
+    },
+    "cca:league:111492": {
+      "fingerprint": "25233f64944cb1c4",
+      "name": "Winter 2027 Tuesday Downtown Indoor Volleyball 6's League - Fountain Square",
+      "start_date": "2027-01-05",
+      "last_seen": "2026-12-11T13:08:49+00:00"
+    },
+    "cca:league:111489": {
+      "fingerprint": "69760c33e95dc10c",
+      "name": "Winter 2027 Tuesday Indoor Volleyball 6's League - FBA (NEW LEAGUE)",
+      "start_date": "2027-01-05",
+      "last_seen": "2026-12-11T13:08:49+00:00"
+    },
+    "ibeach-leagues:league:109186": {
+      "fingerprint": "714965f4ddaae491",
+      "name": "Friday Adult Open Play",
+      "start_date": "2027-01-15",
+      "last_seen": "2026-12-11T13:08:49+00:00"
     }
   }
 }
