@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T13:08:49+00:00",
+  "updated_at": "2026-12-12T13:08:03+00:00",
   "events": {
     "cca:league:106341": {
       "fingerprint": "5368e7b51656bb73",
@@ -12,12 +12,6 @@
       "name": "Late Fall 2026 Sunday Downtown Indoor Volleyball 6's League - Fountain Square",
       "start_date": "2026-10-11",
       "last_seen": "2026-08-19T15:55:02+00:00"
-    },
-    "ibeach-tournaments:tournament:40178": {
-      "fingerprint": "06431d282d62c3ab",
-      "name": "Bluefire Quads Classic",
-      "start_date": "2026-09-12",
-      "last_seen": "2026-08-19T16:06:18+00:00"
     },
     "ibeach-tournaments:tournament:40742": {
       "fingerprint": "833ecdcf153c47ce",
@@ -584,10 +578,10 @@
       "last_seen": "2026-12-04T13:08:07+00:00"
     },
     "ibeach-tournaments:tournament:42710": {
-      "fingerprint": "397499e4de0fe4f6",
+      "fingerprint": "675211b727f89c74",
       "name": "iBeach Mens/Women 2s A & BB",
       "start_date": "2026-12-12",
-      "last_seen": "2026-11-10T13:07:34+00:00"
+      "last_seen": "2026-12-12T13:08:03+00:00"
     },
     "ibeach-tournaments:tournament:42743": {
       "fingerprint": "6dd71ebe66e1a48f",
@@ -632,10 +626,10 @@
       "last_seen": "2026-11-13T13:07:48+00:00"
     },
     "cca:league:110083": {
-      "fingerprint": "9ba0d13119c40ac3",
+      "fingerprint": "94e1c88439d4565f",
       "name": "Winter 2027 Monday Indoor Volleyball 6's League - JCC",
       "start_date": "2027-01-04",
-      "last_seen": "2026-11-13T13:07:48+00:00"
+      "last_seen": "2026-12-12T13:08:03+00:00"
     },
     "cca:league:110080": {
       "fingerprint": "68b5f9d3d7285d3b",
