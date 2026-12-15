@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T13:08:03+00:00",
+  "updated_at": "2026-12-15T13:08:56+00:00",
   "events": {
     "cca:league:106341": {
       "fingerprint": "5368e7b51656bb73",
@@ -97,12 +97,6 @@
       "start_date": "2026-10-31",
       "last_seen": "2026-10-22T13:12:19+00:00"
     },
-    "ibeach-tournaments:tournament:41098": {
-      "fingerprint": "658df67f8fd1c06c",
-      "name": "iBeach JUNIORS AVPA 18-12u",
-      "start_date": "2026-09-13",
-      "last_seen": "2026-08-26T13:23:53+00:00"
-    },
     "ibeach-leagues:league:106805": {
       "fingerprint": "cb4a06a362a3fa9f",
       "name": "Friday Adult Open Play",
@@ -144,12 +138,6 @@
       "name": "iBeach JUNIORS AVPA 18-12u",
       "start_date": "2026-10-31",
       "last_seen": "2026-10-21T13:12:39+00:00"
-    },
-    "ibeach-leagues:league:106840": {
-      "fingerprint": "fbedaa5ebae322fa",
-      "name": "2026 Fall Adult Beach Volleyball Skills Clinic Mondays 6-7p",
-      "start_date": "2026-09-14",
-      "last_seen": "2026-08-27T16:44:07+00:00"
     },
     "cca:league:102735": {
       "fingerprint": "6f6eeeab5af8a0b4",
@@ -674,10 +662,10 @@
       "last_seen": "2026-12-05T13:06:47+00:00"
     },
     "cca:league:110074": {
-      "fingerprint": "de5afe1a35031eca",
+      "fingerprint": "741c771c5b0e0560",
       "name": "Winter 2027 Wednesday Indoor Volleyball 6's League - Pro Net Sports - Fishers",
       "start_date": "2027-01-06",
-      "last_seen": "2026-11-13T13:07:48+00:00"
+      "last_seen": "2026-12-15T13:08:56+00:00"
     },
     "cca:league:110068": {
       "fingerprint": "9caea1f3a9590afe",
@@ -692,10 +680,10 @@
       "last_seen": "2026-12-05T13:06:47+00:00"
     },
     "cca:league:110076": {
-      "fingerprint": "2ff86f565204f1f2",
+      "fingerprint": "e4ab56a14fd70fbe",
       "name": "Winter 2027 Thursday Indoor Volleyball 6's League - Pro Net Sports/Fishers YMCA - Fishers",
       "start_date": "2027-01-07",
-      "last_seen": "2026-11-13T13:07:48+00:00"
+      "last_seen": "2026-12-15T13:08:56+00:00"
     },
     "cca:league:110070": {
       "fingerprint": "a66c92e368144066",
@@ -710,16 +698,16 @@
       "last_seen": "2026-11-13T13:07:48+00:00"
     },
     "cca:league:110079": {
-      "fingerprint": "75adf7410c168148",
+      "fingerprint": "f8ab6a3ca9814717",
       "name": "Winter 2027 Sunday Indoor Volleyball 6's League - Jordan YMCA",
       "start_date": "2027-01-10",
-      "last_seen": "2026-11-13T13:07:48+00:00"
+      "last_seen": "2026-12-15T13:08:56+00:00"
     },
     "cca:league:110078": {
-      "fingerprint": "d0e4812a9d55832c",
+      "fingerprint": "41dce5b40da5b25b",
       "name": "Winter 2027 Sunday Volleyball 6's League - HRH YMCA (AVON)",
       "start_date": "2027-01-10",
-      "last_seen": "2026-11-13T13:07:48+00:00"
+      "last_seen": "2026-12-15T13:08:56+00:00"
     },
     "cca-tournaments:tournament:102368": {
       "fingerprint": "2e023485d522ebe6",
