@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T13:07:18+00:00",
+  "updated_at": "2026-12-23T13:07:00+00:00",
   "events": {
     "cca:league:106341": {
       "fingerprint": "5368e7b51656bb73",
@@ -578,10 +578,10 @@
       "last_seen": "2026-12-05T13:06:47+00:00"
     },
     "cca:league:110082": {
-      "fingerprint": "8c265a1b36f0fd0f",
+      "fingerprint": "b47845fdf0ed0adc",
       "name": "Winter 2027 Monday Indoor Volleyball 6's League - Academy Westfield",
       "start_date": "2027-01-04",
-      "last_seen": "2026-11-13T13:07:48+00:00"
+      "last_seen": "2026-12-23T13:07:00+00:00"
     },
     "cca:league:110083": {
       "fingerprint": "94e1c88439d4565f",
@@ -650,10 +650,10 @@
       "last_seen": "2026-12-05T13:06:47+00:00"
     },
     "cca:league:110076": {
-      "fingerprint": "e4ab56a14fd70fbe",
+      "fingerprint": "2ff86f565204f1f2",
       "name": "Winter 2027 Thursday Indoor Volleyball 6's League - Pro Net Sports/Fishers YMCA - Fishers",
       "start_date": "2027-01-07",
-      "last_seen": "2026-12-19T13:06:30+00:00"
+      "last_seen": "2026-12-23T13:07:00+00:00"
     },
     "cca:league:110070": {
       "fingerprint": "a66c92e368144066",
@@ -768,6 +768,12 @@
       "name": "Coed Reverse 4v4 January 23rd 12:00pm start",
       "start_date": "2027-01-23",
       "last_seen": "2026-12-20T13:06:19+00:00"
+    },
+    "ibeach-leagues:league:111639": {
+      "fingerprint": "88c2efa0b47081a6",
+      "name": "Indoor Spring 2027 Sunday Coed 6v6 Levels Rec/B/BB",
+      "start_date": "2027-02-21",
+      "last_seen": "2026-12-23T13:07:00+00:00"
     }
   }
 }
