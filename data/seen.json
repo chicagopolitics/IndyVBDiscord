@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:07:00+00:00",
+  "updated_at": "2026-12-24T13:06:29+00:00",
   "events": {
     "cca:league:106341": {
       "fingerprint": "5368e7b51656bb73",
@@ -774,6 +774,12 @@
       "name": "Indoor Spring 2027 Sunday Coed 6v6 Levels Rec/B/BB",
       "start_date": "2027-02-21",
       "last_seen": "2026-12-23T13:07:00+00:00"
+    },
+    "ibeach-leagues:league:111640": {
+      "fingerprint": "0d4dc2b5313cbab1",
+      "name": "Indoor Spring 2027 Monday Coed 6v6 Level Rec/B or B/BB",
+      "start_date": "2027-02-22",
+      "last_seen": "2026-12-24T13:06:29+00:00"
     }
   }
 }
