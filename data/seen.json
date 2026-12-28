@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:06:35+00:00",
+  "updated_at": "2026-12-28T13:07:44+00:00",
   "events": {
     "cca:league:106341": {
       "fingerprint": "5368e7b51656bb73",
@@ -12,12 +12,6 @@
       "name": "Late Fall 2026 Sunday Downtown Indoor Volleyball 6's League - Fountain Square",
       "start_date": "2026-10-11",
       "last_seen": "2026-08-19T15:55:02+00:00"
-    },
-    "ibeach-tournaments:tournament:37013": {
-      "fingerprint": "0f11d4d8c9b2c532",
-      "name": "AVP A and B: Mens 2s and Women 2s",
-      "start_date": "2026-09-26",
-      "last_seen": "2026-08-19T16:06:18+00:00"
     },
     "ibeach-tournaments:tournament:37414": {
       "fingerprint": "1a0267b4d5245ebc",
@@ -168,12 +162,6 @@
       "name": "Bluefire Quads Classic '26",
       "start_date": "2026-11-07",
       "last_seen": "2026-09-08T17:05:05+00:00"
-    },
-    "ibeach-tournaments:tournament:41524": {
-      "fingerprint": "0fc32115cace37be",
-      "name": "High School Dance Marathon Fundraiser Coed 4v4 (Zionsville HS)",
-      "start_date": "2026-09-27",
-      "last_seen": "2026-09-10T16:54:01+00:00"
     },
     "ibeach-leagues:league:106809": {
       "fingerprint": "3bf0b2ebcaceb200",
@@ -780,6 +768,12 @@
       "name": "Friday Adult Open Play",
       "start_date": "2027-01-29",
       "last_seen": "2026-12-25T13:06:35+00:00"
+    },
+    "ibeach-leagues:league:111967": {
+      "fingerprint": "6d8e4563f3695ffc",
+      "name": "Indoor Winter 2027 Sunday Coed 6v6 Levels Rec/Beginner 4p games",
+      "start_date": "2027-02-07",
+      "last_seen": "2026-12-28T13:07:44+00:00"
     }
   }
 }
