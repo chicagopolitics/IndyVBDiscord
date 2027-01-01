@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:06:49+00:00",
+  "updated_at": "2027-01-01T13:06:23+00:00",
   "events": {
     "cca:league:106341": {
       "fingerprint": "5368e7b51656bb73",
@@ -120,12 +120,6 @@
       "name": "Late Fall 2026 Monday Indoor Volleyball 6's League - The Ark (Greenwood)",
       "start_date": "2026-10-26",
       "last_seen": "2026-08-27T16:44:07+00:00"
-    },
-    "ibeach-leagues:league:106807": {
-      "fingerprint": "c5a685294b936fcb",
-      "name": "Friday Adult Open Play",
-      "start_date": "2026-10-02",
-      "last_seen": "2026-09-25T13:11:28+00:00"
     },
     "cca:league:102739": {
       "fingerprint": "40d6935d1fff2e5a",
@@ -560,10 +554,10 @@
       "last_seen": "2026-12-05T13:06:47+00:00"
     },
     "cca:league:110082": {
-      "fingerprint": "b47845fdf0ed0adc",
+      "fingerprint": "8c265a1b36f0fd0f",
       "name": "Winter 2027 Monday Indoor Volleyball 6's League - Academy Westfield",
       "start_date": "2027-01-04",
-      "last_seen": "2026-12-23T13:07:00+00:00"
+      "last_seen": "2027-01-01T13:06:23+00:00"
     },
     "cca:league:110083": {
       "fingerprint": "94e1c88439d4565f",
@@ -686,10 +680,10 @@
       "last_seen": "2026-12-25T13:06:35+00:00"
     },
     "ibeach-leagues:league:109185": {
-      "fingerprint": "0c6c0b4e9f3b5e9b",
+      "fingerprint": "0dfbd83e823a070e",
       "name": "Friday Adult Open Play",
       "start_date": "2027-01-08",
-      "last_seen": "2026-12-04T13:08:07+00:00"
+      "last_seen": "2027-01-01T13:06:23+00:00"
     },
     "ibeach-leagues:league:110753": {
       "fingerprint": "f1da6e2b6a8e7ec2",
